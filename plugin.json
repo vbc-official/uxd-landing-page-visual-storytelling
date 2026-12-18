@@ -1,0 +1,17 @@
+{
+  "name": "uxd-landing-page-visual-storytelling",
+  "displayName": "Structuring Above-the-Fold Hero Sections and Proof Hierarchy (Cấu trúc phần Hero đầu trang và phân cấp bằng chứng xã hội trên Landing Page)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-landing-page-visual-storytelling",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Structuring Above-the-Fold Hero Sections and Proof Hierarchy | Cấu trúc phần Hero đầu trang và phân cấp bằng chứng xã hội trên Landing Page - Thiết kế Landing Page tỷ lệ chuyển đổi cao",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-landing-page-visual-storytelling (Cấu trúc phần Hero đầu trang và phân cấp bằng chứng xã hội trên Landing Page) to my current task",
+    "Validate inputs and checklist for uxd-landing-page-visual-storytelling"
+  ]
+}
